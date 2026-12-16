@@ -670,6 +670,9 @@ a:hover {
 }
 
 .featured-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   padding: 32px 28px;
   background: linear-gradient(160deg, var(--navy-900) 0%, var(--navy-950) 100%);
   color: #dbe6f1;
