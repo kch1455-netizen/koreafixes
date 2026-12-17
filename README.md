@@ -1,6 +1,6 @@
 # KoreaFixes — static site
 
-Plain HTML/CSS/JS site for **koreafixes.com**. No build step, no framework — upload or connect the folder and deploy.
+Plain HTML/CSS/JS site for **KoreaFixes**. Live at `https://koreafixes.kch1455.workers.dev` (custom domain `koreafixes.com` not connected yet). No build step, no framework — upload or connect the folder and deploy.
 
 ## Site structure
 
@@ -54,7 +54,7 @@ Both hosts serve `articles/<slug>/index.html` at `/articles/<slug>/` and the roo
 - **Email address**: the pages use `hello@koreafixes.com` (Contact, About, Privacy, Affiliate Disclosure, legal text). Set up a mailbox or free Cloudflare Email Routing forward to a real inbox, or replace the address in those files plus the two `mailto:` links on `contact.html`.
 - **AdSense**: ad code is not inserted yet (deliberately — wait for account approval). When adding AdSense, place the auto-ads/ads.txt entries and update `privacy.html` only if the ad provider changes.
 - **Byline**: post 01 keeps the source front-matter byline “Korea Guide Editorial” (shown in the article hero and structured data). Change it in `articles/korea-booking-without-korean-phone-number/index.html` if a real editor name is preferred.
-- **Domain-dependent tags**: canonical, Open Graph and JSON-LD URLs all point to `https://koreafixes.com/...` already.
+- **Domain-dependent tags**: canonical, Open Graph, Twitter and JSON-LD URLs all point to `https://koreafixes.kch1455.workers.dev/...` (the current live host). When the custom domain is connected, replace that host string in all `*.html`, `robots.txt` and `sitemap.xml` files.
 
 ## Adding a new guide
 

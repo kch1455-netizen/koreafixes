@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://koreafixes.com/sitemap.xml
+Sitemap: https://koreafixes.kch1455.workers.dev/sitemap.xml
