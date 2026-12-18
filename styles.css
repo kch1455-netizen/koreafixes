@@ -1260,6 +1260,18 @@ a:hover {
   background: var(--navy-50);
 }
 
+.article-hero-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.article-body .article-hero-figure {
+  max-width: 100%;
+  margin: 28px 0;
+}
+
 .article-layout {
   display: grid;
   grid-template-columns: 252px minmax(0, 1fr);
